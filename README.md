@@ -5,15 +5,15 @@ Personal website for Robert Lemon. Built with [11ty](https://www.11ty.dev/) and 
 ## Setup
 
 ```bash
-npm install
+pnpm install
 ```
 
 ## Development
 
 ```bash
-npm start        # serve with live reload at http://localhost:8080
-npm run build    # build to _site/
-npm test         # clean build and generated-site regression tests
+pnpm start        # serve with live reload at http://localhost:8080
+pnpm run build    # build to _site/
+pnpm test         # clean build and generated-site regression tests
 ```
 
 ## Structure
@@ -37,4 +37,4 @@ _site/           # generated output (gitignored)
 
 ## Regression tests
 
-Run `npm test` to build from an empty `_site/` and test the generated output. The tests cover routes, navigation, local assets, canonical URLs, and the sitemap. The tests also preserve the pun image maps and family history content. GitHub Actions runs this command for pull requests, `main`, and Renovate branches.
+Run `pnpm test` to build from an empty `_site/` and test the generated output. The tests cover routes, navigation, local assets, canonical URLs, and the sitemap. The tests also preserve the pun image maps and family history content. GitHub Actions runs this command for pull requests, `main`, and Renovate branches.

@@ -3,9 +3,9 @@
 ## Build
 
 ```bash
-npm install
-npm run build    # outputs to _site/
-npm start        # dev server with live reload
+pnpm install
+pnpm run build    # outputs to _site/
+pnpm start        # dev server with live reload
 ```
 
 ## Architecture

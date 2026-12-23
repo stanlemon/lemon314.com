@@ -1,13 +1,14 @@
 {
   "name": "lemon314.com",
   "version": "1.0.6",
+  "packageManager": "pnpm@12.23.0",
   "description": "",
   "main": "index.js",
   "scripts": {
     "build": "eleventy",
     "start": "eleventy --serve",
     "clean": "node --input-type=module -e \"import { rmSync } from 'node:fs'; rmSync('_site', { recursive: true, force: true });\"",
-    "pretest": "npm run clean && npm run build",
+    "pretest": "pnpm run clean && pnpm run build",
     "test": "node --test tests/GeneratedSiteTest.js"
   },
   "repository": {
@@ -25,10 +26,5 @@
   "dependencies": {
     "@11ty/eleventy": "^3.1.8",
     "@11ty/eleventy-img": "^7.1.1"
-  },
-  "overrides": {
-    "htmlparser2@7": {
-      "domutils": "^4.1.0"
-    }
   }
 }
