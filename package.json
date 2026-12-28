@@ -1,7 +1,7 @@
 {
   "name": "lemon314.com",
-  "version": "1.0.6",
-  "packageManager": "pnpm@12.23.0",
+  "version": "1.0.7",
+  "packageManager": "pnpm@12.31.0",
   "description": "",
   "main": "index.js",
   "scripts": {
@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/stanlemon/lemon314.com#readme",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-img": "^7.1.1"
   }
 }
